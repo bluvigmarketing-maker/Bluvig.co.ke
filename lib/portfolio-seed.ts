@@ -7,6 +7,87 @@ import type { PortfolioProject } from "@/lib/portfolio";
  */
 export const PORTFOLIO_SEED: PortfolioProject[] = [
   {
+    "id": "gachau-njoroge",
+    "title": "Gachau Njoroge",
+    "type": "Personal brand website",
+    "service": "websites",
+    "summary": "A rebuild of the WordPress site of Gachau Njoroge, a Nairobi bodybuilder and online fitness coach, as a fast Next.js site for coaching, consultations and brand partnerships, with a built-in CRM for the leads it brings in.",
+    "year": "2026",
+    "visible": true,
+    "featured": true,
+    "link": "https://gachaunjoroge.com/",
+    "industry": "Fitness and coaching",
+    "location": "Nairobi, Kenya",
+    "features": [
+      "Online coaching, personal training and meal plan packages",
+      "Coaching application, enhancement intake and brand enquiry forms",
+      "Calorie (TDEE) calculator",
+      "Built-in CRM: contacts, pipelines, bookings and payments",
+      "Redirects from the old WordPress URLs and WhatsApp click tracking"
+    ],
+    "stack": [
+      "Next.js"
+    ],
+    "own": false,
+    "image": "/work/gachau-njoroge.webp",
+    "imagePhone": "/work/gachau-njoroge-phone.webp"
+  },
+  {
+    "id": "alexal-international",
+    "title": "Alexal International",
+    "client": "Alexal International Learning Center",
+    "type": "Education website and learning platform",
+    "service": "web-applications",
+    "summary": "A website and online learning platform for Alexal International Learning Center, which offers tuition, home schooling and online courses across the IGCSE, IB, CBC, 8-4-4 and CBSE curricula.",
+    "year": "2026",
+    "visible": true,
+    "featured": true,
+    "link": "https://alexalinternational.com/",
+    "industry": "Education",
+    "features": [
+      "Pages for five curricula (IGCSE, IB, CBC, 8-4-4, CBSE)",
+      "Programmes: tuition, home schooling, proficiency tests and languages",
+      "Online courses",
+      "Online enrolment and become-a-tutor applications",
+      "Student sign-in and dashboard"
+    ],
+    "stack": [
+      "Next.js",
+      "Supabase"
+    ],
+    "own": false,
+    "image": "/work/alexal-international.webp",
+    "imagePhone": "/work/alexal-international-phone.webp"
+  },
+  {
+    "id": "tawakul-foundation",
+    "title": "Tawakul Foundation",
+    "type": "Charity website",
+    "service": "websites",
+    "summary": "A website for Tawakul Foundation, a Muslim charity in Busia that supports orphans, widows, the elderly and families in hardship, with fundraising projects and M-Pesa donations.",
+    "year": "2026",
+    "visible": true,
+    "featured": true,
+    "link": "https://www.tawakulfoundation.org/",
+    "industry": "Non-profit",
+    "location": "Busia, Kenya",
+    "features": [
+      "Fundraising project pages",
+      "Donate with M-Pesa (STK Push)",
+      "Volunteer and partner sign-up",
+      "Admin dashboard for donations",
+      "Contact page"
+    ],
+    "stack": [
+      "Next.js",
+      "Supabase",
+      "M-Pesa Daraja"
+    ],
+    "own": false,
+    "image": "/work/tawakul-foundation.webp",
+    "imagePhone": "/work/tawakul-foundation-phone.webp"
+  },
+  {
     "id": "rich-g-collection",
     "title": "Rich G Collection",
     "type": "E-commerce website",
